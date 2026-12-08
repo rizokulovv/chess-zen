@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="utf-8" />
+    <title>Chess Zen — Staunton preview</title>
+    <script type="importmap">
+      { "imports": { "three": "./node_modules/three/build/three.module.js", "three/addons/": "./node_modules/three/examples/jsm/" } }
+    </script>
+    <style>
+      html,
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background: radial-gradient(120% 95% at 50% 30%, #ecebe8 0%, #d9d7d3 55%, #c7c5c1 100%);
+        font-family: system-ui, sans-serif;
+        color: #55524d;
+      }
+      #grid {
+        display: grid;
+        grid-template-columns: repeat(6, 168px);
+        justify-content: center;
+        gap: 4px 22px;
+        padding: 30px 0 22px;
+      }
+      figure {
+        margin: 0;
+        text-align: center;
+      }
+      #grid canvas {
+        width: 168px;
+        height: 280px;
+        display: block;
+      }
+      figcaption {
+        margin-top: 2px;
+        font-size: 11px;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        opacity: 0.75;
+      }
+      #big {
+        display: flex;
+        justify-content: center;
+      }
+      #big canvas {
+        height: 760px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="grid"></div>
+    <div id="big"></div>
+    <script type="module" src="./render.js"></script>
+  </body>
+</html>
